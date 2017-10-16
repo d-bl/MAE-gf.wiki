@@ -4,7 +4,7 @@
 * [Sunny stitch](#sunny-stitch)
 * [Ants](#ants)
 <br>
-(c) Marian Tempels
+(c) M. Tempels
 <br><br>
 
 ### Introduction
