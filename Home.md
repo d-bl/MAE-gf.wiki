@@ -1,4 +1,5 @@
-**These pages are being moved [here](https://maetempels.github.io/MAE-gf).**
+## These pages are moved [here](https://maetempels.github.io/MAE-gf).
+## This wiki is not updated anymore.
 
 ### Contents
 * [Introduction](#introduction)
