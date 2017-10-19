@@ -1,5 +1,4 @@
-<span color="red">These pages are being moved [here](https:maetempels.github.io/MAE-gf).</span>
-
+**These pages are being moved [here](https://maetempels.github.io/MAE-gf).**
 
 ### Contents
 * [Introduction](#introduction)
