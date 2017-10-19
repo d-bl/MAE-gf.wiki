@@ -1,3 +1,6 @@
+<span color="red">These pages are being moved [here](https:maetempels.github.io/MAE-gf).</span>
+
+
 ### Contents
 * [Introduction](#introduction)
 * [How to use this wiki](#how-to-use-this-wiki)
